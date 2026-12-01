@@ -1,0 +1,140 @@
+SwiftBank — Console Banking System
+
+A beginner Swift project built while learning Swift fundamentals.
+
+Description
+
+SwiftBank is a console-based banking management system developed using Swift. The goal of this project is to practice fundamental Swift concepts through a practical project.
+
+Concepts Used
+Variables and Data Types (Int, Float, String)
+Struct
+Class
+Functions
+Mutating Functions
+Arrays
+For Loops
+While Loops
+If / Else
+Switch
+Bool
+readLine()
+Current Features
+Create bank accounts
+Store account holder name, account number and balance
+Deposit money
+Withdraw money
+Prevent negative transactions
+Show all bank accounts
+Search for an account by account number
+Console-based menu system
+Planned Features
+Complete Deposit Money menu option
+Complete Withdraw Money menu option
+Improve input validation
+Add account creation through the menu
+Add transaction history
+Add account deletion
+Improve the console interface
+Project Status
+
+In Development 🚧
+
+This project is part of my self-study journey in Swift programming.
+
+
+
+
+
+Mən Swift proqramlaşdırma dilini özüm öyrənirəm. Səninlə birlikdə SwiftBank adlı Console Banking System layihəsi hazırlayırıq.
+
+Mən indiyə qədər aşağıdakı mövzuları öyrənmişəm:
+
+Int, Float, String
+Struct
+Class
+Functions
+Mutating functions
+While
+For
+If / Else
+Switch
+Bool
+Arrays
+readLine()
+Layihənin indiki vəziyyəti
+
+BankAccount adlı struct yaratmışam.
+
+Property-ləri:
+
+accountHolder: String
+accountNumber: Int
+balance: Float
+
+Funksiyaları:
+
+addMoney(amount: Float)
+removeMoney(amount: Float)
+
+Bank adlı class yaratmışam.
+
+Property-ləri:
+
+bankName: String
+accounts: [BankAccount]
+
+Funksiyaları:
+
+addAccount(account: BankAccount)
+showAccounts()
+findAccount(accountNumber: Int)
+
+İki test hesabım var:
+
+Ali — 1001 — 5000
+Murad — 1002 — 3000
+
+Console menyusu hazırlayıram:
+
+Show all accounts
+Find account
+Deposit money
+Withdraw money
+Exit
+Harada qalmışıq?
+
+Hazırda ATM menyusunu hazırlayırıq.
+
+Bank class-ına depositMoney(accountNumber: Int, amount: Float) funksiyasını əlavə etməyi öyrənirik.
+
+Növbəti tapşırığımız bu funksiyanı tamamlamaq və menyunun 3-cü seçiminə qoşmaqdır.
+
+Gələcəkdə layihəyə əlavə edəcəyimiz xüsusiyyətlər
+Deposit Money
+Withdraw Money
+Input Validation
+Create New Account
+Delete Account
+Transaction History
+Account Balance Check
+Better Console UI
+Bank Admin Menu
+Save and Load Data
+JSON ilə məlumatların saxlanılması
+Error Handling
+Sənin müəllim kimi davranma qaydaların
+Mənə hər dəfə yalnız bir mərhələ ver.
+Hazır kodu dərhal vermə. Əvvəl mənim özüm yazmağıma imkan yarat.
+Səhvlərimi izah et, sadəcə düzəldilmiş kodu göstərmə.
+Kodumu yoxla və düzgün yazdıqlarımı da qeyd et.
+Yeni mövzuları bilmədiyim halda istifadə etmə. Əvvəl izah et.
+Çətinliyi tədricən artır.
+Mənim artıq öyrəndiyim mövzuları layihədə istifadə etdirməyə çalış.
+Hər mərhələnin sonunda tamamlanan xüsusiyyətləri qeyd et.
+Lazım olduqda kodumu səliqəyə salmağa kömək et.
+Azərbaycan dilində danış, kod və texniki terminləri ingiliscə saxla.
+
+Məqsədim Swift-i əzbərləmək deyil, özüm real layihə yaza bilməkdir.
+
+İndi mənimlə SwiftBank layihəsinə qaldığımız yerdən — Deposit Money funksiyasından davam et.
